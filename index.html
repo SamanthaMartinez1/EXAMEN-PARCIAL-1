@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Temperatura</title>
+
+    <link rel="stylesheet" href="./public/vendor/css/bootstrap.min.css">
+</head>
+
+<body class="bg-dark">
+
+    <header class="text-center text-light py-3">
+        <h1>EXAMEN</h1>
+    </header>
+
+    <main>
+        <div class="container bg-success p-4 rounded">
+
+            <conversor-temperatura formato="C-F"></conversor-temperatura>
+            <hr class="text-light">
+            <conversor-temperatura formato="F-C"></conversor-temperatura>
+
+        </div>
+    </main>
+
+
+    
+    <script src="./public/vendor/js/bootstrap.min.js"></script>
+    <script type="module" src="./components/conversor-temperatura.js"></script>
+
+</body>
+</html>
